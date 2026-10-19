@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <div style="height:auto; width:50%; background-color:lightslategray; ">
+            <h1 style="background-color:lightseagreen;">Bio Data</h1>
+            <form >
+                <label for="fullName">Full Name</label>
+                <input 
+                type="text"
+                placeholder="Enter Full Name"
+                id="fullName" 
+                name="fullName"
+                minlength="3"
+                maxlength="30"
+                required>
+                <br>
+                <br>
+                <label for="age">Age</label>
+                <input 
+                type="number"
+                placeholder="Enter Age"
+                id="age"
+                name="age"
+                min="18"
+                max="30"
+                required>
+                <br>
+                <br>
+                <label for="">Gender</label>
+                <input 
+                type="radio"
+                id="male"
+                name="gender"
+                value="male">
+                <label for="male">Male</label>
+                <input 
+                type="radio"
+                id="female"
+                name="gender"
+                value="female">
+                <label for="female">Female</label>
+                <input 
+                type="radio"
+                id="others"
+                name="gender"
+                value="others">
+                <label for="others">Others</label>
+                <br>
+                <br>
+                <label for="skills">Skills:</label>
+                <input 
+                type="checkbox"
+                name="skills"
+                id="cooking"
+                value="cooking">
+                <label for="cooking">Cooking</label>
+                <input 
+                type="checkbox"
+                id="singing"
+                value="singing"
+                name="skills">
+                <label for="singing">singing</label>
+                <br>
+                <br>
+                
+                <label for="job">Job:</label>
+                <select name="job" id="job">
+                    <option value="Engineer">Engineer</option>
+                    <option value="Graphic Designer">Graphic Designer</option>
+                     <option value="Doctor" selected>Doctor</option>
+                </select>
+                <br>
+                <br>
+                <label for="qualification">Highest qualification</label>
+                <select name="qualification" id="qualification">
+                    <option value="graduate">Graduate</option>
+                    <option value="postgraduate" selected>Post Graduate</option>
+                    <option value="masters">Masters</option>
+                </select>
+                <br><br>
+                <label for="salary">Salary:</label>
+                <input type="number" placeholder="Enter Your Salary in LPA" min="5">
+                <br>
+                <br>
+                <label for=" ">Zodiac:</label>
+                <input type="radio" name="zodiac" id="aries" value="aries">
+                <label for="aries">Aries</label>
+                <input type="radio" name="zodiac" id="gemini" value="gemini">
+                <label for="gemini">Gemini</label>
+                <input type="radio" name="zodiac" id="leo" value="leo">
+                <label for="leo">Leo</label>
+                <br>
+                <br>
+                <fieldset>
+                    <legend >Address</legend>
+                    <label for="houseno">House Number</label>
+                    <input type="number" name="houseno" id="houseno">
+                    <br>
+                    <br>
+                    <label for="streetname">StreetName</label>
+                    <input type="text" id="streetname" name="streetname">
+                    <br>
+                    <br>
+                    <label for="district">District</label>
+                    <input type="text" name="district" id="district">
+                    <br>
+                    <br>
+                    <label for="pincode">Pincode</label>
+                    <input type="number" name="pincode" id="pincode" pattern="[0-9]{6}">
+
+                </fieldset>
+                <br>
+                <br>
+                <label for="dob">DOB</label>
+                <input type="date" name="dob" id="dob" min="1996-01-01" max="2008-01-01">
+                <br>
+                <br>
+                <label for="religion">Religion</label>
+                <input type="radio" name="religion" id="hindu" value="hindu">
+                <label for="hindu">Hindu</label>
+                <input type="radio" name="religion" id="christian" value="christian">
+                <label for="christian">christian</label>
+                <input type="radio" name="religion" id="muslim" value="muslim">
+                <label for="muslim">Muslim</label>
+                <br>
+                <br>
+
+
+                <label for="contact">Contact</label>
+                <input type="tel" name="contact" id="contact" pattern="[0-9]{10}" placeholder="Enter the Number">
+                <br>
+
+
+
+                <br>
+                <label for="instagram">Instagram Id:</label>
+                <input type="url" name="instagram" id="instagram" placeholder="Enter Instagram URL">
+                <br><br>
+                <label for="photo">Photo</label>
+                <input type="file" name="photo" id="photo" accept=".jpg,.pdf,.jpeg">
+                
+                <br>
+                <br>
+                <button>Submit</button>
+            </form>
+        </div>
+    </center>
+</body>
+</html>
