@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let str="Abishek";
+        // let str1='Abi';
+        // let str2=new String("Abi");//new is a keyword helps to create an object.
+        // console.log(str2);
+        // concole.log(typeof str2);
+
+        //Methods
+        let str="Abishek";
+
+        let lengthOfStr=str.length;
+        console.log(lengthOfStr);
+
+        let data=str.at(6);//it accepts -ve,+ve arguments
+        console.log(data);
+
+        data=str.charAt(4);//it acccepts +ve arguments
+        console.log(data);
+
+        let str2="India";
+        res=str2.concat("Is my country",true,1234);
+        console.log(res);
+
+        let str3="Sundari";
+        res=str3.endsWith("i");//returns boolean value
+        console.log(res);
+
+        res=str3.startsWith("S")
+        console.log(res);
+
+        let str4="karthi";
+        res=str4.includes("thi");
+        console.log(res);
+
+        //substring slice substr
+        //Extract the part of the string
+
+        let str5="Ruturaj";
+        let res2=str5.slice();
+        console.log(res2);
+        res2=str5.slice(3);
+        console.log(res2);
+        res2=str5.slice(2,5);//(2,5-1)
+        console.log(res2);//tur
+        res2=str5.slice(-3);
+        console.log(res2);//raj
+        res2=str5.slice(-5,-1);//(-5,-1-1=-2)
+        console.log(res2);//tura
+        res2=str2.slice(-5,-5);//second argument is smaller than first argument it will always give me empty string.
+        console.log(res2);//empty string
+
+        //substring
+        let res3=str5.substring(3);
+        console.log(res3); 
+        res3=str5.substring(-4);//it will internally convert -ve index to 0 index
+        console.log(res3);//Ruturaj
+        res3=str5.substring(2,5);
+        console.log(res3);
+        res3=str5.substring(5,2);//it will internaly swap the values when 1st argument is greater than 2nd argument
+        console.log(res3);
+        res3=str5.substring(-1,0);//it will give empty string
+        console.log(res3);
+
+        //substr
+        let str6="Anushka Sharma";
+        let res4=str6.substr(0);
+        console.log(res4);
+        res4=str6.substr(3,6);
+        console.log(res4);
+        res4=str6.substr(-5,3);
+        console.log(res4);
+
+        //padend and padstart and toString
+        let contact=1234567890;
+        // let str7=contact.toString();
+        // console.log(str7);
+        // let lastThree=str7.slice(-3);
+        // console.log(lastThree);
+        // let masked=lastThree.padStart(10,"X");
+        // console.log(masked);
+        let masked=contact.toString().slice(-3).padStart(10,"x");
+        console.log(masked);
+        masked=contact.toString().slice(0,3).padEnd(10,"Abi")
+        console.log(masked);
+
+        //split method
+        let sent="I am Sundari";
+        let res5=sent.split();
+        console.log(res5);
+        res5=sent.split("")
+        console.log(res5);
+        res5=sent.split("",5);
+        console.log(res5);
+        res5=sent.split(" ");
+        console.log(res5);
+
+        //trim,trimEnd and trimStart
+        let str8="       Abishek    ";
+        console.log(str8);
+        let res6=str8.trimStart();
+        console.log(res6);
+        res6=str8.trimEnd();
+        console.log(res6);
+        res6=str8.trim();
+        console.log(res6);
+
+
+    </script>
+</body>
+</html>

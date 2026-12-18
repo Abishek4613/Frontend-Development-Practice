@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <!--theme button -->
+        <input type="submit">
+
+        <!-- Search Bar -->
+        <input type="text" class="search">
+        <h1 id="inputData"></h1>
+
+    <script>
+        // let form=document.querySelector("form");
+        // let theme=true;
+        // btnClick=()=>{
+        //     if(theme==true){
+        //         document.body.style.backgroudColor="black";
+
+        //         theme=!theme;
+        //     }
+        //     else{
+        //         document.body.style.backgroudColor="white";
+
+        //     }
+        // }
+
+        let searchBar=document.querySelector(".search");
+        let inputData=document.querySelector("#inputData");
+        searchBar.addEventListener("input",(e)=>{
+            console.log(e.target.value);
+            inputData.innerText=e.target.value;
+        });
+    </script>
+</body>
+</html>

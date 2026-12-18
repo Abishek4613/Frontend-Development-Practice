@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+
+
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+           
+        }
+        body{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:gray;
+
+        }
+        body>#formbox{
+            height:70%;
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            border-radius:5px;
+            border: 2px solid whitesmoke;
+            background-color: whitesmoke;
+        }
+        h2>span{
+            color:rgb(241, 0, 229);
+        }
+        form{
+            height:60%;
+            width: 85%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+        form>a{
+            color: black;
+            display: flex;
+            justify-content: center;
+            text-decoration: none;
+        }
+        form>a:active{
+            color:orangered;
+        }
+        [type="text"]{
+            border-color:rgba(0, 0, 0, 0.562);
+            height: 27px;
+            border-radius:10px;
+        }
+        [type="password"]{
+            border-color:rgba(0, 0, 0, 0.562);
+            height: 27px;
+            border-radius: 10px;
+        }
+        [type="submit"]{
+            color:white;
+            border-color: orangered;
+            background-color: orangered;
+            height: 29px;
+            border-radius: 5px;
+        }
+        [type="submit"]:active{
+            background-color:transparent;
+            color: orangered;
+        }
+        [type="submit"]:hover{
+            cursor: pointer;
+        }
+        p{
+            margin-right: 65px;
+        }
+        p>a{
+            text-decoration: none;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div id="formbox">
+        <h2>Techno <span>Smarter</span></h2>
+        <form action="">
+            <label for="uname">Username or Email</label>
+            <input type="text" id="uname">
+            <label for="pwd">Password</label>
+            <input type="password" id="pwd">
+            <input type="submit" value="Login">
+            <a href="#">Forgot Password?</a>
+        </form>
+        <p>Don't have an account? <a href="#">Sign up</a></p>
+    </div>
+</body>
+</html>

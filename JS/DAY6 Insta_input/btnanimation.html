@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        button{
+            padding: 14px 30px;
+            background-color: lightcoral;
+            border: 2px solid lightcyan;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+        }
+        button::after{
+            content: "";
+            height: 100%;
+            width: 0%;
+            background-color: lightskyblue;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index:-1;
+            transition: width 1s;
+        }
+        button:hover::after{
+            width: 100%;
+            color:white;
+        }
+        
+    </style>
+</head>
+<body>
+    <button>Submit</button>
+</body>
+</html>

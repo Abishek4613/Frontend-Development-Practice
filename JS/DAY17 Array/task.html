@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name=prompt("Enter name");
+        // console.log(name);
+        let dob=prompt("Enter Date Of Birth");
+        // console.log(dob);
+        let phno=prompt("Enter Phone Number");
+        // console.log(phno);
+    
+        let res1=name.split(" ",1);
+        let res2=dob.substr(0,2);
+        let res3=dob.substr(8,2);
+        let res4=phno.substr(7,3);
+
+        console.log(res1+"@"+res2+res3+res4);
+        
+        
+    </script>
+</body>
+</html>

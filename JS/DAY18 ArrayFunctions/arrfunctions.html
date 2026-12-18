@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array Function</h1>
+    <script>
+        //concat-it is used to merge the two arrays
+        let arr=[15,12,45,7,21];
+
+        let res=arr.concat(true);
+        console.log(res);
+
+        let arr1=["Apple","Pear","Guava"];
+        let arr2=["Orange","Grapes","Pineapple"];
+        console.log(arr1);
+        console.log(arr2);
+
+        let mergedArr=arr1.concat(arr2);
+        console.log(mergedArr);
+        //push
+        let res2=arr1.push(arr2);
+        console.log(arr1)
+        console.log(res2);
+
+        //indexOf-it returns the index position of Element
+        let res3=arr1.indexOf("Pear");
+        console.log(res3);//1
+
+        let arr4=["Shirt","Pant","Jeans","Tie","shirt","shirt","Jeans"];
+        
+        //lastIndexOf- it returns the last index value
+        let res4=arr4.lastIndexOf("shirt");
+        console.log(res4);
+
+        //find
+        let arr5=["shanu","shanvi","shiva","shiva","sharmila","shiva"];
+
+        let res5=arr5.find(function(ele){
+            if(ele=="shakeela"){
+                return ele;
+            }
+        });
+        console.log(res5);
+
+        //findlast
+        res5=arr5.findLast((ele) => ele =="shanvi");
+
+
+        //sort
+        let arr6=[12,34,32,42,1,0];
+        let res6=arr6.sort(function(a,b){
+            return a-b;//sort the array in ascending order
+            // return b-a;//sort the array in decsending order
+        });
+        console.log(res6);
+
+        let arr7=["apple","papaya","pear","pineapple","grapes","pomegranate","Orange"];
+        
+        let res7=arr7.sort(function(a,b){
+            return a.charCodeAt(0)-b.charCodeAt(0);
+        });
+        console.log(res7);
+
+    </script>
+</body>
+</html>

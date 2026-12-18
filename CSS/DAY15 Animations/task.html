@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+           
+            justify-content: center;
+            align-items: center;
+        }
+        .main{
+    
+            height:40px;
+            width: 150px;
+            border-radius: 20px;
+            background-color: aqua;
+            display: flex;
+            /* justify-content: center; */
+            align-items: center;
+    
+
+        }
+        .main>.scroller{
+            margin-left:15px ;
+            height:40px;
+            width:20px;
+            background-color: aliceblue;
+            border-radius: 10px;
+            position: relative;
+
+        }
+        .scroller>.scrlbtn{
+            height: 13px;
+            width: 14px;
+            border-radius:50px;
+            position: absolute;
+            background-color: black;
+            animation-name: btn;
+            animation-iteration-count: infinite;
+            animation-duration: 1s;
+            animation-direction:alternate;
+
+
+        }
+        @keyframes btn{
+           0%{
+            top: 0;
+           }
+           25%{
+            top:25px;
+           }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="scroller">
+            <div class="scrlbtn"></div>
+        </div>
+        <p>Scroll Button</p>
+    </div>
+</body>
+</html>

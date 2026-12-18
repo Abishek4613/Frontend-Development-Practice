@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Descendent Selector*/
+        #firstlist #firstitem{
+            color: blue;
+        }
+        /*Child Selector*/
+        #firstlist>li{
+            color: orange;
+        }
+
+        /*Adjacent Sibling  Selectors*/
+        h1+p{
+            color: lightsalmon;
+        }
+        
+        h1+h1{
+            color:blue;
+        }
+
+        /*General Sibling Selectors*/
+        h2~p{
+            color: chartreuse;
+        }
+    </style>
+</head>
+<body>
+    <h1>Combinator Selector</h1>
+    <ul id="firstlist">
+        <li id="firstitem">Item1</li>
+        <li> Item2</li>
+        <li>Item3</li>
+        <ol>
+            <li id="firstitem">Item 1</li>
+            <li>Item2</li>
+            <li>Item3</li>
+        </ol>
+    </ul>
+    <ul>
+        <li id="firstitem">Apple</li>
+        <li>Orange</li>
+        <li>Mango</li>
+        <li>PineApple</li>
+    </ul>
+
+
+    <h1>First Heading</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint, nulla.</p>
+
+    <h1>Second Heading</h1>
+    <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, voluptas!
+    </p>
+
+    <h1>Third Heading</h1>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates, laudantium?</p>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad, vel?</p>
+
+    <h1>Hello</h1>
+    <h1>Hii</h1>
+    <h1>Byee</h1>
+
+
+
+    <h2>General Sibling</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, tempora.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae temporibus iste in hic quasi autem quod dolor, atque a eaque cumque odio. Quas, possimus? Eligendi sed veritatis nihil neque. Sit?</p>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat cupiditate enim, velit eos et iure nemo id saepe asperiores amet officiis quis. Doloribus, nostrum. Nesciunt velit nemo aut eum quaerat?</p>
+
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, sapiente?</p>
+    </div>
+</body>
+</html>

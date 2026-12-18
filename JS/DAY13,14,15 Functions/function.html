@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Functions in JS</h1>
+    <script>
+        function functionName(){
+            console.log("Iam a function");
+        }
+        functionName();
+ 
+        // Anonymous function 
+        //It is generally used to be passed as an argument or as a callback funtion
+        // function (){
+        //     console.log("Hello this is Anonymous Function");
+        // }
+
+        //Funciton expression
+        //Function stored inside a variable known as function expression
+        let func=function(){
+            console.log("Hey this is function expression");
+        };
+        func();
+
+        let func2=function demo(){
+            console.log("I am demo");
+        };
+        
+        let func3=functionName;
+        func3();
+        functionName();
+
+        function greet(){
+            console.log("Hello World");
+            return "Gopal";
+        }
+
+
+        //to do storing the reference of greet inside demo
+        let demo=greet;
+        // demo();
+        // console.log(demo());
+        //todo storing the returned value from demo inside the value
+        let value=demo();
+        console.log(value);
+
+        // // IIFE
+        // //Immediately Invoked Function Expression, it will be executed just after declaration
+        let date ="shanu";
+        
+        (function (user){
+            console.log("I am an IIFE Function");
+            console.log("Hii "+user);
+        })("abishek");
+
+        (function(){
+            console.log("Another IIFE");
+        })();
+
+        //Arrow Function //ES6 Features
+        let arrow=()=> console.log("Hello this is arrow function");
+        arrow();
+        let retVal=arrow();
+        console.log(retVal);
+
+        let arrow2=()=> "Shanu";
+        let retVal2=arrow2();
+        console.log(retVal2);
+
+        let sumOfTwo=(a,b)=> a+b;
+        // console.log(sumOfTwo());
+        console.log(sumOfTwo(18,18));
+
+        // function sum(a,b){
+        //     return a+b;
+        // }
+
+        let arrow3=()=>{
+            let a="Shanu";
+            let b="Payal";
+            let c="Chhaya";
+            return {a,b,c};
+        }
+        
+        console.log(arrow3());
+
+        //HIGHER ORDER FUNCTION HOF(HoF accepts function as an argument)  and CallBack Function(Function passed as an argument known as callback)
+        function hof(a){
+            console.log(a);
+            a();
+        }
+        // hof(12);
+        hof(function (){
+            console.log("Helloo I am call back function");
+        });
+        
+        function res(a,b){
+            console.log(a+b);
+        }
+
+        function addition(param1){
+            console.log("This is an addition function");
+            console.log(param1);
+            param1(10,20);
+        }
+        addition(res);
+
+        let add=(a,b)=>a+b;
+        // console.log(add(1,2));
+
+        function arradd( param2){
+            console.log("this 2");
+            param2(1,2);   
+        }
+        arradd(add);
+
+
+        // function hoff(a){
+        //     console.log(a);
+        //     // a();
+        // }
+        // hoff(()=>"Abishek");
+        // hoff((function(){return "Abi"})());
+
+
+        // //Temperature Converter
+        // let celsius=30;
+        // let TemperatureConverter=(celsius,callback)=>{
+        //     return callback(celsius);
+        // };
+
+        // let tempInFahrenHeit =(degreeInCel)=>{
+        //     return (degreeInCel*9)/5+32;
+        // };
+
+        // let tempInKelvin=(degreeInCel)=>{
+        //     return degreeInCel+273.15;
+        // };
+
+        // let fahrenheit=TemperatureConverter(celsius,tempInFahrenHeit);
+        // console.log(fahrenheit);
+        // let kelvintemp=TemperatureConverter(celsius,tempInKelvin);
+        // console.log(kelvintemp);
+
+        
+
+
+        // //NESTED FUNCTION
+        // function parent (){
+        //     console.log("parent");
+        //     function child(){
+        //         console.log("Child");
+        //     }
+        //     child();
+        // }
+        // parent();
+
+        // function outerFunc(){
+        //     console.log("Outer Function");
+        //     function InnerFunc(){
+        //         console.log("Inner Function");
+        //     }
+        //     //return InnerFunc();//undefined
+        //     return InnerFunc;
+        // }
+        // // console.log(outerFunc());
+        // // let retVal3=outerFunc();
+        // // retVal3();
+
+        // outerFunc()();
+
+        // //Closures
+        // //Colosures is a mechanism where Inner function can able to access the Outer Function variables even after execution of outer function.
+
+        // let s="Abishek";
+        // console.log(s);
+        // function parentt(){
+        //     let fName="Rohith";
+        //     console.log(fName);
+
+        //     function childd(){
+        //         return fName+"Sharma";
+        //     }
+        //     return childd;
+        // }
+
+        // let data =parentt();
+        // let retVal4=data();
+        // console.log(retVal4);
+        // console.log(data());
+
+        // //Generator Function
+
+        // function* users(){
+        //     yield console.log("shanu");
+        //     yield console.log("dora");
+        //     yield console.log("bheem");
+        //     yield console.log("nobita")
+        //     yield console.log("hattori")
+
+        //     return "Last Statement";
+        // }
+
+        // let data1=users();
+        // console.log(data1);
+
+        // let res=data.next();
+        // console.log(res);
+
+        // res=data.next();
+        // console.log(res);
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array in JavaScript</h1>
+    <script>
+        let str=new String("Abishek");
+        console.log(str);
+        console.log(str[0]);
+        str[0]="i"
+        console.log(str);
+
+        let arr=new Array(1,2,3,4,5,6);
+        console.log(arr);
+        console.log(arr[0]);
+        arr[0]=100;
+        console.log(arr);
+
+        let arr2=["apple","berry","coconut","dragonfruit","pineapple"];
+        console.log(arr2[3]);
+        console.log(arr2[100]);//undefined
+
+        //Properties and methods
+        let numberOfElements =arr2.length;
+        console.log(numberOfElements);
+        arr2.length=2;
+        console.log(arr2);
+        arr2.length=1000;
+        console.log(arr2);//['apple', 'berry', empty × 998]
+
+        //at
+        let res=arr2.at(1);
+        console.log(res);//berry
+        res=arr2.at(10);
+        console.log(res);//undefined
+        res=arr2.at(-3);
+        console.log(res);//undefined
+
+        //push
+        res=arr2.push("Grapes");
+        console.log(arr2);// ['apple', 'berry', empty × 998, 'Grapes']
+        console.log(res);// push method will return the length of the array after pushing element
+
+        //pop-removes the element at the last.(it affects the original array).
+        console.log(arr2);
+        let data=arr2.pop();
+        console.log(arr2);
+        console.log(data);//pop method returns the removed element
+
+        //shift-removes the first element(it affects the original array).
+        console.log(arr2);
+        let res2=arr2.shift();
+        console.log(arr2);
+        console.log(res2);// shift method return the removed element
+
+        //unshift-adds the element at first 
+        let res3=arr2.unshift("Pluto");
+        console.log(arr2);
+        console.log(res3);
+
+        //slice - extract the particular element-(does not affect he actual array)
+        let arr3=["Earth","Jupitar","Mars","Venus","Mercury","Uranus","Saturn","Neptune"];
+        let res4=arr3.slice(2,7);//(2,7-1=6)
+        console.log(res4);
+        res4=arr3.slice(-4,-1);
+        console.log(res4);
+        // console.log(arr3)
+
+        //splice 
+        // let res5=arr3.splice(1);
+        // console.log(res5);
+        // console.log(arr3);
+
+        let res6=arr3.splice(3,1);
+        console.log(res6);
+        console.log(arr3);
+
+        // let res7=arr3.splice(3,1,"pluto");
+        // console.log(res7);
+        // console.log(arr3);
+
+        let res7=arr3.splice(1,0,"pluto");
+        console.log(res7);
+        console.log(arr3);
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        header{
+            height: 10vh;
+            width: 100%;
+            background-color:rgb(206, 16, 16);
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        
+        }
+        header>.name{
+            width: 20%;
+            /* background-color: blue; */
+        }
+        header>.nav{
+            height: 100%;
+            width:50%;
+            /* background-color: rgb(153, 51, 51); */
+            
+        }
+        header>.nav>ul{
+            height: 10vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            list-style: none;
+        }
+        .nav>ul>li>a{
+
+            color: black;
+            text-decoration: none;
+        }
+
+        header>.cv{
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 2px 3px;
+            background-color: rgb(0, 0, 0);
+            box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.404);
+            
+
+        }
+        header>.cv>a{
+            text-decoration: none;
+            color: rgb(206, 16, 16);
+        }
+        header>.cv:hover{
+            background-color: transparent;
+        }
+        header>.cv>a:hover{
+            text-decoration: none;
+            color: black;
+        }
+        /* Home Page CSS */
+        #home{
+            height: 90vh;
+            width: 100vw;
+           display: flex;
+
+        }
+        #home>.left{
+            padding-top: 100px;
+            padding-left:50px;
+            height: 100%;
+            width: 60%;
+            /* background-color: rgb(99, 64, 133); */
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        .left>.fname{
+            display: flex;
+            
+        }
+        #home>.left>.fname>p{
+            color: black;
+            background-color: red;
+            border: 1px solid black;
+            border-radius: 4px;
+            padding:2px 3px;
+            font-weight:600;
+            box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.404);
+            
+        }
+        .btn>button{
+            padding: 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+            background-color: red;
+            font-weight: 600;
+            margin-right:15px;
+        }
+        .btn>button:hover{
+            border: 1px solid rgb(206, 16, 16);
+            background-color: white;
+            color:rgb(206, 16, 16);
+        }
+
+        .socialicons>a>i{
+            border: 1px solid black;
+            border-radius: 50%;
+            padding:5px ;
+            font-size:23px;
+            margin-right:20px;
+            color:black;
+            background-color: rgb(206, 16, 16);
+            font-weight:400;
+            box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.404);
+        }
+        .socialicons>a>i:hover{
+            background-color: aliceblue;
+            color: rgb(206, 16, 16);
+            border: 1px solid rgb(206, 16, 16);
+           box-shadow: 3px 3px 7px rgb(206, 16, 16);
+        }
+
+        #home>.right{
+            height: 100%;
+            width: 40%;
+            /* background-color: yellowgreen; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .right>img{
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            box-shadow: 3px 3px 15px rgb(206, 16, 16);
+        }
+        .right>img:hover{
+            box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.562);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="name"><h1>SpiderMan</h1></div>
+        <div class="nav">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Projects</a></li>
+                <li><a href="">Contacts</a></li>
+            </ul>
+        </div>
+        <div class="cv">
+            <a href="#" >Download CV <i class="bx bx-file-detail"></i></a>
+        </div>
+    </header>
+    <!-- Home Page -->
+    <section id="home">
+        <div class="left">
+            <div class="fname"><p>SpiderMan</p></div>
+            <div class="head"><h1>I'm <span>Full Stack Developer</span></h1></div>
+            <div class="para"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab aliquam rerum amet excepturi reprehenderit sint consequatur magni, expedita eaque, sunt debitis eligendi tempora quis aspernatur?</p></div>
+            <div class="btn">
+                <button>Hire me</button>
+                <button>Download Cv<i class="bx bx-file-detail"></i></button>
+            </div>
+            <div class="socialicons">
+                <a href=""><i class="bxl bx-instagram"></i></a>
+                <a href=""><i class="bxl bx-linkedin-square"></i></a>
+                <a href=""><i class="bx bx-basketball"></i></a>
+                <a href=""><i class="bxl bx-github"></i></a>
+            </div>
+        </div>
+
+        <div class="right">
+            <img src="./spidy.png" alt="">
+        </div>
+    </section>
+</body>
+</html>

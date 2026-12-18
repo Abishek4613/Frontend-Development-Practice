@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #heading{
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading" class="heading1 heading">hello this is tiger</h1>
+    <p id="para1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat voluptatum corporis quo minima sed modi.</p>
+
+    <h1 id="heading" class="heading2 heading" >This is second para</h1>
+    <p id="para2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias consequuntur eaque id nostrum nulla pariatur?
+    </p>
+
+    <script>console.log(document);
+        // console.log(document.getElementById("heading"));
+
+        let heading1=document.getElementById("heading");
+        console.log(heading1);
+        console.log(heading1.attributes);//First matching elements
+
+        let headings=document.getElementsByClassName("heading");
+        console.log(headings);//HTML Collection
+
+        let elementByID=document.getElementById("para");
+        console.log(elementByID);//null
+
+        let myHeading = document.getElementsByClassName("myheading");
+        console.log(myHeading);// Empty HTML Collection
+
+        let tags=document.getElementsByTagName("h1");
+        console.log(tags);
+
+        let query=document.querySelector("#heading");//CSS selectors
+        console.log(query);
+    </script>
+
+</body>
+</html>

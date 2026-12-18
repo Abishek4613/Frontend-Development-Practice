@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            position: absolute;
+            /* right: 0; */
+            animation-name: movebox;
+            animation-duration: 4s;
+            /* animation-iteration-count:5s; */
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            /* animation-delay: 5s; */
+            /* animation-timing-function: ease; */
+            /* animation-timing-function: ease-in; */
+            /* animation-timing-function: ease-out; */
+            /* animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+            /* animation-iteration-count: 6; */
+            /* animation-fill-mode: forwards; */
+            
+            background-color: blue;
+
+        }
+
+        /* @keyframes movebox {
+            from{
+               left: 0;
+                top: 0;
+            }
+            to{
+                top: 0;
+                left:calc(100vw - 200px);
+                background-color: red;  
+            }
+
+        } */
+
+        @keyframes movebox {
+            0%{
+                left: 0;
+                top: 0;
+            }
+            25%{
+                left: calc(100vw - 200px);
+                top: 0;
+                background-color: lightcoral;
+                border-radius: 50% 0;
+            }
+            50%{
+                left: calc(100vw - 200px);
+                top: calc(100vh - 200px);
+                background-color: purple;
+                border-radius: 0 50%;
+            }
+            75%{
+                left:0;
+                top:calc(100vh - 200px);
+                border-radius: 0 50%;
+
+            }
+            100%{
+                left: 0;
+                top: 0;
+                border-radius: 50% 0;
+            }
+        }
+         
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+
+</body>
+</html>
+

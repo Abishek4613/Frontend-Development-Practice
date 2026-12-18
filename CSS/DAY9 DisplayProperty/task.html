@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100vw;
+            border: 2px solid blue;
+        }
+        nav{
+            height: 40%;
+            width: 100%;
+            border:2px solid lightgreen;
+            background-color: lightgreen;
+        }
+        main{
+            height:60%;
+            width: 100%;
+            border: 2px solid red;
+            
+
+        }
+        main>#sec1{
+            height:100%;
+            width: 49%;
+            border: 2px solid blueviolet;
+            display: inline-block;
+        
+            
+        }
+        main>#sec2{
+            height:100%;
+            width: 49%;
+            border: 2px solid yellow;
+            display: inline-block;
+            
+        }
+        #sec1>#box1{
+            height:30%;
+            width: 100%;
+            border: 2px solid saddlebrown;
+            background-color: saddlebrown;
+        }
+        #sec1>#box2{
+            height: 30%;
+            width:100%;
+            border:2px solid yellow;
+            background-color: yellow;
+        }
+        #sec1>#box3{
+            height:40%;
+            width: 100%;
+            border: 2px solid blueviolet;
+            background-color: blueviolet;
+        }
+        #sec2>#box11{
+            height: 50%;
+            width: 100%;
+            background-color: red;
+        }
+        #sec2>#box22{
+            height: 50%;
+            width:100%;
+            background-color:blue;
+        }
+
+
+
+        
+    </style>
+</head>
+<body>
+    <nav></nav>
+    <main>
+        <section id="sec1">
+            <section id="box1"></section>
+            <section id="box2"></section>
+            <section id="box3"></section>
+        </section>
+        <section id="sec2">
+            <section id="box11"></section>
+            <section id="box22"></section>
+        </section>
+    </main>
+</body>
+</html>

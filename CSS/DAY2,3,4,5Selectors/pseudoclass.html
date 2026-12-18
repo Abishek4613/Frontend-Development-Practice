@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        /*Attribute Selector*/
+        [type]{
+            color: blueviolet;
+        }
+
+        [type="text"]:hover{
+            background-color: blue;
+        }
+        h1:hover{
+            color: red;
+        }
+        button:hover{
+            background-color: lightcoral;
+        }
+        [type="password"]:focus{
+            background-color: crimson;
+        }
+        #phno:active{
+            background-color: lightgreen;
+        }
+        a{
+            color: darkgreen;
+        }
+        a:active{
+            color: chocolate;
+        }
+        a:visited{
+            color:red;
+        }
+        li:first-child{
+            color:blue;
+        }
+
+        li:last-child{
+            color: green;
+        }
+        li:nth-child(3){
+            color: brown;
+        }
+        li:nth-child(even){
+            color:hotpink
+        }
+
+        li:nth-child(odd){
+            color: aqua;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>form</h1>
+    <label for="naame">Name</label>
+    <input type="text" name="name" id="naame" required>
+    <br>
+    <br>
+    <label for="pwd">Password</label>
+    <input type="password" name="password" id="pwd">
+    <br>
+    <br>
+    <label for="phno">Phone No:</label>
+    <input type="tel" name="phno" id="phno">
+    <button>submit</button>
+    <br>
+    <br>
+    <p>click here<a href="https://www.youtube.com">Youtube</a></p>
+    <p>click here<a href="https://www.myntra.com">Myntra</a></p>
+    <p>click here<a href="https://www.zomato.com">Zomato</a></p>
+    
+
+    <ol>
+        <li>list1</li>
+        <li>list2</li>
+        <li>list3</li>
+        <li>list4</li>
+        <li>list5</li>
+        <li>list6</li>
+        <li>list7</li>
+    </ol>
+</body>
+</html>

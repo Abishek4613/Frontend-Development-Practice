@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+        <style>
+            h1{
+                color:lightseagreen;
+            }
+            h1::first-letter{
+                color:navy;
+            }
+            p::first-line{
+                background-color: lightblue;
+                font-size:20px;
+            }
+            li{
+                /*list-style-type: circle;*/
+            }
+            li::marker{
+                content: "😎";
+            }
+            #item2::marker{
+                content:"@";
+            }
+            p::selection{
+                color:lightseagreen;
+                background-color: black;
+            }
+            li::after{
+                content:"!@#$";
+            }
+            li::before{
+                content: "cofee or code";
+                color:lightpink;
+            }
+        </style>
+</head>
+<body>
+    <h1>Hello Pseudo Element Selectors</h1>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <ol>
+        <li>Item 1</li>
+        <li id="item2">Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+        <li>Item 5</li>
+    </ol>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur labore illum mollitia repellendus! Facilis hic aliquid quia voluptates assumenda minima
+         accusantium officiis et earum deleniti placeat quo,reprehenderit impedit repudiandae architecto quae! Quisquam natus, nulla officia, sed nostrum nam eaque
+        non repellat culpa minus voluptatem reiciendis at est distinctio blanditiis!</p>
+</body>
+</html>

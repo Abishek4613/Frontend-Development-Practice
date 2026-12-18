@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        main{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:#0B4376;
+        }
+        .home{
+            height: 80%;
+            width: 90%;
+            background-color:#1B90D1;
+        }
+        header{
+            height: 10vh;
+            width:100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background-color: #1D6CB6;
+        }
+        header>.wname{
+            height: 100%;
+            width: 15%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:white;
+            /* background-color: rgba(0, 128, 0, 0.534); */
+        }
+        header>.wname>i{
+            font-weight: 900;
+        }
+        header>.nav{
+            height: 100%;
+            width: 60%;
+            /* background-color: rgba(165, 42, 42, 0.295); */
+        }
+        header>.nav>ul{
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            list-style-type: none;
+        }
+        header>.nav>ul>li>a{
+            color: whitesmoke;
+            text-decoration: none;
+        }
+        .btn{
+            padding: 9px;
+            border:1px solid white;
+            color: blue;
+            border-radius:5px;
+            background-color:white;
+        }
+        .home>.content{
+            height:85%;
+            width: 100%;
+            display:flex;
+        }
+        .home>.content>.left{
+            height:100%;
+            width: 60%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+            color: white;
+            /* background-color: brown; */
+        }
+        .home>.content>.left>.heading{
+            width: 40%;
+            margin-left: 30px;
+        }
+        .home>.content>.left>.para{
+            width: 60%;
+            margin-left: 30px;
+        }
+        .home>.content>.left>.btns{
+            margin-left: 30px;
+        }
+        .home>.content>.left>.btns>a{
+            color: white;
+            margin-left: 30px;
+
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="home">
+            <header>
+                <div class="wname"><i class="bxf bx-plus bx-remove-padding" style="color:#0B4376;"></i><h2>Healthwise</h2></div>
+                <div class="nav">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About US</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Patient Portal</a></li>
+                        <li><a href="#">Contact US</a></li>
+                        <li><a href="#">Biog</a></li>
+                    </ul>
+                </div>
+                <button class="btn">Book an appointment</button>
+                </header>
+            <div class="content">
+                <div class="left">
+                    <div class="heading">
+                       <h1>Providing life-
+                            changing health 
+                            solutions for you
+                        </h1>
+                    </div>
+                    <div class="para">
+                        <p>At Healthwise Clinic, we empower you with compassionate 
+                            care and innovative treatments for optimal health and vitality.
+                        </p>
+                    </div>
+                    <div class="btns">
+                        <button class="btn">Book an appointment</button>
+                        <a href="#">Learn more</a>
+                    </div>
+                </div>
+                <div class="right">
+                    <img src="./photo.png" alt="" height="100%" width="140.5%">
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

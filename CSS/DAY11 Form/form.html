@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.904),rgb(111, 20, 114));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        body>.formbox{
+            height: 60%;
+            width: 50%;
+            border: 2px solid rgb(111, 20, 114);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content:center ;
+            align-items: center;
+            gap: 15px;
+            
+        }
+        .formbox>form{
+            height: 70%;
+            width: 83%;
+            /* border: 2px solid black; */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .formbox>h2{
+            color: rgb(111, 20, 114);
+        }
+        form>input{
+            height: 30px;
+            width: 80%;
+            background-color: transparent;
+            border-color: rgb(196, 13, 196);
+            border-radius: 7px;
+        }
+        [type="submit"]{
+            background-color: rgb(111, 20, 114);
+            color: gray;
+            border-radius: 7px;
+            font-weight:550;
+        }
+        [type="submit"]:hover{
+            background-color:transparent ;
+            color: rgb(111, 20, 114);
+            cursor: pointer;
+        }
+
+        form>a{
+            color: rgb(111, 20, 114);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="formbox">
+        <h2>Login Here</h2>
+        <form action="">
+            <input type="text" placeholder="Enter Username">
+            <input type="password" placeholder="Enter Password">
+            <input type="submit" value="Login Here">
+            <a href="#" >forgot Password!</a>
+        </form>
+    </div>
+</body>
+</html>
