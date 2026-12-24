@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Aynchronous in JavaScript</h1>
+    <!-- Asynchronous 
+        =============
+     we can achieve asynchronous in 3 ways
+     1.Timer Function
+     2.CallBack Function
+     4.Promise
+     5.Async/await
+     -->
+
+     <!-- Timer Function
+          ==============
+          1.setTimeout()
+          2.setInterval()
+          3.clearTimeout()
+          4.clearInterval()
+          5.setImmediate()-we will not use this function
+         -->
+    <script>
+
+        function task1(){
+            console.log("Task 1 executed");
+        }
+        task1();
+
+        function heavyTask(){
+            for(let i=0;i<10000;i++){
+                console.log("Task is running");
+            }
+        }
+        // heavyTask();
+        //setTimeout()-funtion executes after the specifed Time.
+        setTimeout(function(){
+            heavyTask();
+        },1000);
+
+        function task3(){
+            console.log("Task 3 has been executed");
+        }
+        task3();
+
+        
+    </script>
+</body>
+</html>

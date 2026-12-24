@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Timer</h1>
+    <h1 id="timerVal">0</h1>
+    <button id="start">Start Timer</button>
+    <button id="stop">Stop Timer</button>
+    <button id="reset">Rest Timer</button>
+    <script>
+        let timerVal=document.getElementById("timerVal");
+        console.log(timerVal);
+        let start=document.getElementById("start");
+        let stop=document.getElementById("stop");
+        let reset=document.getElementById("reset");
+        console.log(stop,reset);
+
+        let interval;
+        start.addEventListener("click",()=>{
+            interval=setInterval(()=>{
+                timerVal.innerText=Number(timerVal.innerText)+1;
+            },1000);
+        });
+
+        stop.addEventListener("click",()=>{
+            clearInterval(interval);
+        });
+
+        reset.addEventListener("click",()=>{
+            clearInterval(interval);
+            timerVal.innerText=0;
+        });
+    </script>
+</body>
+</html>
